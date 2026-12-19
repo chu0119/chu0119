@@ -93,7 +93,8 @@ Metrics are generated daily from explicitly public repositories through the GitH
 ### 最近动态 · Recent Activity
 
 <!-- BEGIN ACTIVITY -->
-- 🧪 [**Pojun**](https://github.com/chu0119/Pojun) — worked on this project
+- 🔀 [**DeepSeekKill**](https://github.com/chu0119/DeepSeekKill) — opened a pull request
+- 🔀 [**Pojun**](https://github.com/chu0119/Pojun) — opened a pull request
 - ✨ [**Norma**](https://github.com/chu0119/Norma) — created something new
 <!-- END ACTIVITY -->
 
