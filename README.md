@@ -95,7 +95,6 @@ Metrics are generated daily from explicitly public repositories through the GitH
 <!-- BEGIN ACTIVITY -->
 - 🚀 [**Pojun**](https://github.com/chu0119/Pojun) — pushed updates
 - 🔀 [**DeepSeekKill**](https://github.com/chu0119/DeepSeekKill) — opened a pull request
-- ✨ [**Norma**](https://github.com/chu0119/Norma) — created something new
 <!-- END ACTIVITY -->
 
 ### 协作 · Collaboration
